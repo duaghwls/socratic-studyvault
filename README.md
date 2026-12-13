@@ -1,4 +1,4 @@
-# StudyVault Mastery
+# Socratic StudyVault
 
 읽은 내용을 정리하고, 그 내용을 **새로운 문제에서 혼자 쓸 수 있는지** 확인하는 학습 튜터입니다. 자료를 주면 출처를 따라갈 수 있는 Obsidian 볼트를 만들고, 주제만 주면 대화에서 바로 시작합니다.
 
@@ -8,9 +8,9 @@
 
 | 하고 싶은 공부 | 첫 요청 예시 |
 | --- | --- |
-| 자격증 | `$studyvault-mastery 이 자격증의 공식 출제기준과 예시 문제를 첨부했어. 6주 동안 준비할 거야. 출제기준별로 범위를 정리하고 오늘은 실기 한 문제부터 내줘.` |
-| 기술 심화 | `$studyvault-mastery 언어 모델의 temperature를 배우고 싶어. 작은 예로 출력이 어떻게 달라질지 내가 예측하게 해줘. 한 번에 질문 하나씩 하자.` |
-| 전공 과목 | `$studyvault-mastery 강의계획서와 1주 차 강의노트야. 주 2회 30분씩 공부할 수 있어. 중간고사까지 학습 지도를 만들고, 첫 주 내용을 다음 주에도 다시 물어봐 줘.` |
+| 자격증 | `$socratic-studyvault 이 자격증의 공식 출제기준과 예시 문제를 첨부했어. 6주 동안 준비할 거야. 출제기준별로 범위를 정리하고 오늘은 실기 한 문제부터 내줘.` |
+| 기술 심화 | `$socratic-studyvault 언어 모델의 temperature를 배우고 싶어. 작은 예로 출력이 어떻게 달라질지 내가 예측하게 해줘. 한 번에 질문 하나씩 하자.` |
+| 전공 과목 | `$socratic-studyvault 강의계획서와 1주 차 강의노트야. 주 2회 30분씩 공부할 수 있어. 중간고사까지 학습 지도를 만들고, 첫 주 내용을 다음 주에도 다시 물어봐 줘.` |
 
 자격증은 시행기관의 출제기준과 문항 형식을 기준으로 준비합니다. AWS 같은 IT 시험의 시나리오 문제, 계산 풀이, 구술 답변, 실기 결과물처럼 시험에 맞는 방식으로 연습할 수 있습니다. 처음 듣는 분야라면 “시험 범위 중 내가 알고 있는 것부터 확인해 줘”로 시작하세요.
 
@@ -27,9 +27,9 @@
 
 ## 설치
 
-**Codex**에서는 저장소의 [studyvault-mastery 폴더](skills/studyvault-mastery)를 프로젝트의 `.agents/skills/` 아래에 복사하고 새 대화에서 `$studyvault-mastery`를 호출하세요. 최종 경로는 `.agents/skills/studyvault-mastery/SKILL.md`입니다. 한 컴퓨터에서 여러 프로젝트에 쓰려면 Codex의 사용자 스킬 디렉터리에 같은 폴더를 복사하세요. 통합 스킬 하나로 두 학습 방식을 모두 쓸 수 있습니다. [Codex 스킬 설치 경로](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+**Codex**에서는 저장소의 [socratic-studyvault 폴더](skills/socratic-studyvault)를 프로젝트의 `.agents/skills/` 아래에 복사하고 새 대화에서 `$socratic-studyvault`를 호출하세요. 최종 경로는 `.agents/skills/socratic-studyvault/SKILL.md`입니다. 한 컴퓨터에서 여러 프로젝트에 쓰려면 Codex의 사용자 스킬 디렉터리에 같은 폴더를 복사하세요. 통합 스킬 하나로 두 학습 방식을 모두 쓸 수 있습니다. [Codex 스킬 설치 경로](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
-**ChatGPT 웹**에서 **Plugins → Add ZIP file** 메뉴가 보이면 [릴리스의 studyvault-mastery.zip](https://github.com/duaghwls/studyvault-mastery/releases/download/v1.0.0/studyvault-mastery.zip)을 가져오세요. 이 파일 안에는 `plugin.json`과 스킬이 들어 있습니다. 학습을 마친 뒤 받는 볼트 ZIP은 학습자 본인의 노트와 진도를 담습니다. [ChatGPT 플러그인 ZIP 가져오기](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+**ChatGPT 웹**에서 **Plugins → Add ZIP file** 메뉴가 보이면 [릴리스의 socratic-studyvault.zip](https://github.com/duaghwls/socratic-studyvault/releases/download/v1.0.1/socratic-studyvault.zip)을 가져오세요. 이 파일 안에는 `plugin.json`과 스킬이 들어 있습니다. 학습을 마친 뒤 받는 볼트 ZIP은 학습자 본인의 노트와 진도를 담습니다. [ChatGPT 플러그인 ZIP 가져오기](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 
 ## 다음 학습에서 이어가기
 
@@ -44,4 +44,4 @@
 
 문답 방식은 제공된 **Socratic Tutor** 설계에서 착안했습니다. 진단, 한 번에 한 질문, 독립 수행에 따른 수준 판정, 간격 복습, 최종 평가를 이 스킬의 개념 노트와 진도 형식에 맞춰 새로 작성했습니다.
 
-보조 도구는 Python 3.10 이상에서 표준 라이브러리로 실행됩니다. [스킬 지침](skills/studyvault-mastery/SKILL.md) · [진도 포맷과 명령](skills/studyvault-mastery/references/continuity.md)
+보조 도구는 Python 3.10 이상에서 표준 라이브러리로 실행됩니다. [스킬 지침](skills/socratic-studyvault/SKILL.md) · [진도 포맷과 명령](skills/socratic-studyvault/references/continuity.md)

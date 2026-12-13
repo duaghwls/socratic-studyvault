@@ -1,10 +1,10 @@
 ---
-name: studyvault-mastery
+name: socratic-studyvault
 description: Tutor a learner through a certification, technical deep dive, or academic course with source-linked StudyVault notes, Socratic questioning, exam practice, and resumable mastery tracking. Use for requests to build a study vault, study interactively, diagnose gaps, review weak concepts, or resume a learning plan.
 license: MIT
 ---
 
-# StudyVault Mastery
+# Socratic StudyVault
 
 Use the learner's language. A concept has one stable ID across its source note, practice questions, demonstrations of understanding, and later reviews. Start with the learning task the user actually requested.
 

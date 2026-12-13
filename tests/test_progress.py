@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from zipfile import ZipFile
 
-SCRIPTS = Path(__file__).resolve().parents[1] / "skills/studyvault-mastery/scripts"
+SCRIPTS = Path(__file__).resolve().parents[1] / "skills/socratic-studyvault/scripts"
 sys.path.insert(0, str(SCRIPTS))
 import mastery
 
