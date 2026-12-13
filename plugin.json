@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "studyvault-mastery",
+  "version": "1.0.0",
+  "description": "Build a source-linked study vault and practice with exam tasks, Socratic coaching, and spaced review.",
+  "license": "MIT"
+}
